@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 142" width="1000" height="142" role="img" aria-label="ROS 2 + PX4 in WSL2. One batch file that sets up ROS 2 Iron, Gazebo Harmonic, MAVROS and PX4 SITL. BATCH  /  BASH  /  ROS 2  /  GAZEBO. PUBLIC.">
+<rect width="1000" height="142" fill="#16161a"/><rect x="0.5" y="0.5" width="999" height="141" fill="none" stroke="#2c2c33"/>
+
+<text x="34" y="58" fill="#8e8c86" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">02</text>
+<text x="92" y="64" fill="#e7e4dd" font-family="'Avenir Next', 'Helvetica Neue', Helvetica, 'Segoe UI', Arial, sans-serif" font-weight="300" font-size="31" letter-spacing="-0.9">ROS 2 + PX4 IN WSL2</text>
+<text x="918" y="55" text-anchor="end" fill="#8e8c86" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2.2">PUBLIC</text>
+<text x="966" y="64" text-anchor="end" fill="#9c9a94" font-family="'Avenir Next', 'Helvetica Neue', Helvetica, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="300">→</text>
+<text x="92" y="95" fill="#9c9a94" font-family="'Avenir Next', 'Helvetica Neue', Helvetica, 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="300">One batch file that sets up ROS 2 Iron, Gazebo Harmonic, MAVROS and PX4 SITL.</text>
+<text x="92" y="123" fill="#8e8c86" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.6">BATCH  /  BASH  /  ROS 2  /  GAZEBO</text>
+</svg>
