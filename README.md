@@ -11,7 +11,7 @@ SITE      kalebkim.dev
 
 ### Selected work
 
-| | | |
+| Project | What it is | Stack |
 |---|---|---|
 | [cubesat-adcs](https://github.com/kalebtkim/cubesat-adcs) | IMU driver, quaternion estimator and fault monitor for a CubeSat, written for F´. In progress. | C++ · GoogleTest |
 | [px4-sitl-ros2-wsl-setup](https://github.com/kalebtkim/px4-sitl-ros2-wsl-setup) | One batch file that sets up ROS 2 Iron, Gazebo Harmonic, MAVROS and PX4 SITL in WSL2. | Batch · Bash |
